@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# OmniAgent Platform
 
-## Getting Started
+A unified, high-performance agentic platform for lead generation, research, and outreach, built with the **21st Agents SDK**.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- 🌐 **Web Scraper Agent**: Extract structured data from dynamic websites using Browser Use.
+- 🔍 **Lead Researcher Agent**: Qualify leads via Exa.ai and send Slack alerts for high-value prospects.
+- ✉️ **Email Outreach Agent**: Manage cold outreach, inbox reviews, and auto-replies via AgentMail.
+- ✨ **Premium Light UI**: A breezy, modern interface with glassmorphism and smooth animations.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework**: Next.js 14+ (App Router)
+- **SDK**: [21st.dev Agents SDK](https://21st.dev/agents)
+- **Styling**: Tailwind CSS + Framer Motion
+- **Integrations**: Browser Use, Exa.ai, Slack, AgentMail
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Setup
 
-## Learn More
+1. **Install Dependencies**:
+   ```bash
+   npm install
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. **Configure Environment**:
+   Edit `.env.local` and add your API keys:
+   - `API_KEY_21ST`: Your server-side key from 21st.dev.
+   - `BROWSER_USE_API_KEY`: For the Web Scraper.
+   - `EXA_API_KEY` & `SLACK_WEBHOOK_URL`: For the Lead Researcher.
+   - `AGENTMAIL_API_KEY` & `AGENTMAIL_INBOX_ID`: For Email Outreach.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. **Deploy Agents**:
+   Follow the 21st SDK instructions to deploy the agents in the `agents/` directory.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. **Run Locally**:
+   ```bash
+   npm run dev
+   ```
 
-## Deploy on Vercel
+## Workflow Example
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Scrape**: "Get all team members and roles from https://example.ai/about"
+2. **Research**: "Research the CTO of Example Corp — john@example.ai"
+3. **Outreach**: "Send a personalized intro email to john@example.ai mentioning his recent work in AI."
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+Built with ❤️ by OmniAgent Team.
